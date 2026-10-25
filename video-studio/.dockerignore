@@ -1,8 +1,0 @@
-.git
-.venv
-data
-backups
-__pycache__
-tests
-.env
-*.pyc

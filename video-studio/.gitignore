@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-data/
-.venv/
-.env
-backups/
-.wheels/
