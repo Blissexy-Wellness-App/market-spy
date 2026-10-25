@@ -1,5 +1,18 @@
 # Blissexy-Wellness-App
 
+## 视频内容工作台
+
+新增项目：[映序 · Video Studio](video-studio/README.md)，用于社媒视频选题、脚本写作与版本管理、制作进度跟踪、发布后流量录入与复盘。
+
+```bash
+cd video-studio
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python app.py
+```
+
+需要 Python 3.10+。已加入管理员登录保护；线上部署见 [部署说明](video-studio/DEPLOYMENT.md)。第一版支持手动录入数据，尚未接入平台账号、自动采集或视频剪辑。
+
 ## 🌟 Project Overview
 Blissexy Wellness is a comprehensive health and lifestyle ecosystem. This repository serves as the core integration hub for the **Bliss-Alpha** smart hardware, our mobile application, and our AI-driven market research frameworks.
 
